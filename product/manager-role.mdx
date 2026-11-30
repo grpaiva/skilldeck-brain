@@ -2,7 +2,7 @@
 title: "The manager role"
 description: "What a manager sees, what they can do, and why the product is built around them."
 icon: "user-cog"
-updated: "2026-11-24"
+updated: "2026-11-30"
 status: "verified"
 ---
 
@@ -51,7 +51,7 @@ One person in depth. With Tracks off, the tabs are **Deck** (opened first), **Jo
 | **Tracks** | The member's current and past Tracks. Open a Track for stage progress on **Overview**, and Advisor threads on **Conversations** (read-only — managers never reply or mark threads read). Meeting-evaluated threads carry stage-check outcomes for the one-meeting deep-dive |
 | **Deck** | The [Member score](#team-score-and-member-score) first, then current scores and confidence across the member's Skills, plus a callout that a quarterly report exists |
 | **Journal** | The member's full Journal, including Evidence Evaluated and Advisor Pick posts. Opening a post leaves its read state unchanged for the member. Evidence Evaluated and Advisor Pick posts carry no action button, because the evidence page and the episode belong to the member |
-| **1-on-1** | Period reports that prepare the leader's one-to-one with the member: a summary, period highlights with their evidence, suggested questions, a PDF, and an optional audio briefing. See [1-on-1 reports](#1-on-1-reports) |
+| **1-on-1** | Period reports that prepare the leader's one-to-one with the member: a summary, period highlights with their evidence and a guiding question each, a PDF, and an optional audio briefing. See [1-on-1 reports](#1-on-1-reports) |
 | **Settings** | The member's Focus Skills, with team and company ones shown read-only, and, with Tracks on, per-member Track Settings |
 
 <Warning>
@@ -103,7 +103,7 @@ Organization Owners and Admins also see the **Organization score** on the organi
   </Accordion>
 
   <Accordion title="Prepare a 1-on-1" icon="messages-square">
-    On the member page's **1-on-1** tab, generate a report for the period since the last one, read its highlights, tick the suggested questions you plan to ask, and download the one-page PDF for the meeting. See [1-on-1 reports](#1-on-1-reports).
+    On the member page's **1-on-1** tab, generate a report for the period since the last one, read its highlights, tick the guiding questions you plan to ask, and download the one-page PDF for the meeting. See [1-on-1 reports](#1-on-1-reports).
   </Accordion>
 
   <Accordion title="Review at the end of a period" icon="calendar-check">
@@ -172,14 +172,17 @@ Generating creates a [Snapshot](/product/snapshots) of the member for the period
 | --- | --- |
 | **Summary** | An opening summary of the period |
 | **Period strip** | Evaluated meetings and evaluations in the period, and the member's Focus Skills |
-| **Period highlights** | 3 to 7 blocks picked from the period's data: Focus Skill, Most evaluated, Strength, Score gain, Attention point, Activity shift, Work setting (Pressure and Complexity), Meeting traction (Effect), and Follow-up on the previous report. Each block gives an observation and a **Hypothesis & conversation angle**, and lists up to three meetings as evidence: title, date, evaluation summary, and score. Each meeting links to its Evidence Evaluated post in the member's **Journal** tab |
-| **Suggested questions** | 2 or 3 open questions to test the hypotheses. Each has a checkbox that stays ticked, and the list has a **Copy** button |
+| **Period highlights** | 3 to 7 blocks picked from the period's data: Focus Skill, Most evaluated, Strength, Score gain, Attention point, Activity shift, Work setting (Pressure and Complexity), Meeting traction (Effect), and Follow-up on the previous report. Each block gives an observation and one **Guiding question** with a checkbox that stays ticked, and lists up to three meetings as evidence: title, date, evaluation summary, and score. Each meeting links to its Evidence Evaluated post in the member's **Journal** tab |
+
+Guiding questions are written from the question bases of the [Manager Playbook](/playbooks/manager-coaching/overview). Focus Skill, Strength, Most evaluated, Work setting, Meeting traction, and Attention point blocks each draw on their own set of bases. Each base asks the member to reflect on what happened, to say what they will do next, or to say what they need from the leader. Score gain, Activity shift, and Follow-up blocks get a question written for that block. A question cites only meetings listed under its own block. Two Focus Skill blocks take different angles, and a report does not reuse the bases of the previous report.
+
+Reports generated before 2026-11-30 show a **Hypothesis & conversation angle** on each block and a **Suggested questions** list with a **Copy** button.
 
 A selector switches between the member's reports. Every leader who can manage the member sees the same reports on that team, including ones another leader generated, and the same ticked questions.
 
-**Download PDF** gives a one-page A4 guide laid out for the meeting, with space for next steps and notes. Japanese, Korean, and Chinese characters do not render in the PDF.
+**Download PDF** gives a one-page A4 guide laid out for the meeting, with each block's guiding question and its tick box, and space for next steps and notes. Japanese, Korean, and Chinese characters do not render in the PDF.
 
-**Generate audio** records a spoken briefing of three to four minutes for the leader who asked for it. The briefing is that leader's own [Advisor Pick](/overview/glossary): it sits in their Advisor Picks feed with a 1-on-1 badge and a **View report** link. The member never receives it.
+**Generate audio** records a spoken briefing of three to four minutes for the leader who asked for it. It closes with the report's guiding questions. The briefing is that leader's own [Advisor Pick](/overview/glossary): it sits in their Advisor Picks feed with a 1-on-1 badge and a **View report** link. The member never receives it.
 
 ### What a report reads
 
