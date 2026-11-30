@@ -2,7 +2,7 @@
 title: "Privacy and data"
 description: "What Skill Deck records, what it deletes, and what a manager can and cannot see."
 icon: "shield"
-updated: "2026-11-24"
+updated: "2026-11-30"
 status: "verified"
 ---
 
@@ -54,7 +54,7 @@ These are the application's stated core privacy commitments, and they are the st
 | Feedback paragraphs | Database | For the life of the account, then wiped on account delete; one paragraph per Focus Skill, written to the evidence owner |
 | Stage-check excerpts from a Track | Database | For the life of the account, then wiped on account delete; short meeting quotes from the stage verifier |
 | Advisor thread messages (stage email and in-app replies) | Database | For the life of the account, then wiped on account delete |
-| 1-on-1 reports | Database | For the life of the member's account, then deleted with it. The summary, highlights, suggested questions with their ticked state, and the period Snapshot. When the leader who generated one deletes their account, the report stays and its author is cleared |
+| 1-on-1 reports | Database | For the life of the member's account, then deleted with it. The summary, highlights with their guiding questions and ticked state, and the period Snapshot. When the leader who generated one deletes their account, the report stays and its author is cleared |
 | Time zone | Database (on the user, and on each Snapshot) | For the life of the account, then wiped on account delete; an IANA zone such as `America/Sao_Paulo` |
 | AI call metrics | Database (a separate `spectra` schema on the same Postgres cluster) | No scheduled expiry; an admin can prune old records from the dashboard's Maintenance screen. The account wipe leaves them in place. One record per AI call: provider, model, token counts, cost, latency, and where the call came from (job, command, or route pattern). A call made during a web request also records the client IP address and browser user agent, plus the user when someone is signed in. Prompt and response text stay out of the record. |
 | Support correspondence | Support systems | 24 months |
@@ -97,7 +97,7 @@ On their team member's page:
 - **Deck** — the **Member score** first: the share of the member's evaluations from the recent window that carried Pressure, Complexity, and Effect, with the kinds of each and the team's share as a reference. Then current scores and confidence across the member's Skills, the same aggregate view the member sees.
 - **Journal** — the member's dispatches, including each **Evidence Evaluated** post (scores, Skill highlights, and Feedback) and each **Advisor Pick** post (Skill, practice, and description). Reading a post leaves its read state unchanged for the member.
 - **Settings** — the member's Focus Skills and, with Tracks on, their Track Settings.
-- **1-on-1** — period reports that leaders generate to prepare a one-to-one: a summary, highlights with up to three meetings each as evidence (title, date, evaluation summary, and score), and suggested questions. A report reads scores, context bonus statistics, Focus Skills, evaluation summaries, and earlier 1-on-1 reports, never transcripts or demonstration quotes. Each evidence link opens the meeting's Evidence Evaluated post in the member's Journal. Only leaders open these reports, and an optional audio briefing goes to the leader's own Advisor Picks. See [1-on-1 reports](/product/manager-role#1-on-1-reports).
+- **1-on-1** — period reports that leaders generate to prepare a one-to-one: a summary, highlights with up to three meetings each as evidence (title, date, evaluation summary, and score), and a guiding question on each highlight. A report reads scores, context bonus statistics, Focus Skills, evaluation summaries, and earlier 1-on-1 reports, never transcripts or demonstration quotes. Each evidence link opens the meeting's Evidence Evaluated post in the member's Journal. Only leaders open these reports, and an optional audio briefing goes to the leader's own Advisor Picks. See [1-on-1 reports](/product/manager-role#1-on-1-reports).
 
 The member's evidence page stays with the member. See [Evidence and evaluation](/product/evidence-and-evaluation).
 
