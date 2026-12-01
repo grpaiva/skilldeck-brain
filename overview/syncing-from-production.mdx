@@ -2,7 +2,7 @@
 title: "Syncing from production"
 description: "How this brain pulls live Skill Deck data through the MCP server, and when to re-run it."
 icon: "refresh-cw"
-updated: "2026-11-23"
+updated: "2026-12-01"
 status: "verified"
 ---
 
@@ -13,7 +13,7 @@ So we pull them from production.
 <Warning>
   **Application seeder files are not a source of truth.** They are development fixtures, and they have already been wrong about three separate things:
 
-  - `database/seeders/AttributeLevels/**` seeds 60 Skills where production runs 58.
+  - `database/seeders/AttributeLevels/**` seeds 60 Skills where production runs 56.
   - Its level text differs substantially from what production serves.
   - `OrganizationPlanSeeder` and `SubscriptionPlanSeeder` held plan prices roughly half the live ones.
 
@@ -135,4 +135,3 @@ Worth knowing what still drifts by hand:
 
 - **Pricing, plans, and fundraising figures.** These are founder-confirmed and live only in [Canonical facts](/overview/canonical-facts). There is no automated source — the application's seeded prices were stale, and its live Stripe configuration is not exposed through the MCP server.
 - Dispatch timings and scoring constants, which come from application configuration rather than the API.
-- Which two Skills are disabled. The MCP returns only active Skills, so the disabled pair is derived by comparing against the seeder list. If a third is ever disabled, the sync will show the removal but the page note needs updating by hand.
