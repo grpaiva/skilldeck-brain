@@ -2,7 +2,7 @@
 title: "Privacy and data"
 description: "What Skill Deck records, what it deletes, and what a manager can and cannot see."
 icon: "shield"
-updated: "2026-11-30"
+updated: "2026-12-02"
 status: "verified"
 ---
 
@@ -97,7 +97,7 @@ On their team member's page:
 - **Deck** — the **Member score** first: the share of the member's evaluations from the recent window that carried Pressure, Complexity, and Effect, with the kinds of each and the team's share as a reference. Then current scores and confidence across the member's Skills, the same aggregate view the member sees.
 - **Journal** — the member's dispatches, including each **Evidence Evaluated** post (scores, Skill highlights, and Feedback) and each **Advisor Pick** post (Skill, practice, and description). Reading a post leaves its read state unchanged for the member.
 - **Settings** — the member's Focus Skills and, with Tracks on, their Track Settings.
-- **1-on-1** — period reports that leaders generate to prepare a one-to-one: a summary, highlights with up to three meetings each as evidence (title, date, evaluation summary, and score), and a guiding question on each highlight. A report reads scores, context bonus statistics, Focus Skills, evaluation summaries, and earlier 1-on-1 reports, never transcripts or demonstration quotes. Each evidence link opens the meeting's Evidence Evaluated post in the member's Journal. Only leaders open these reports, and an optional audio briefing goes to the leader's own Advisor Picks. See [1-on-1 reports](/product/manager-role#1-on-1-reports).
+- **1-on-1** — period reports that leaders generate to prepare a one-to-one: a summary, highlights with up to three meetings each as evidence (title, date, evaluation summary, and score), and a guiding question on each highlight. A report reads scores, context bonus statistics, Focus Skills, evaluation summaries, and earlier 1-on-1 reports, never transcripts or demonstration quotes. Each evidence link opens the meeting's Evidence Evaluated post in the member's Journal. Only leaders and [Skill Deck admins](#what-a-skill-deck-admin-can-see) open these reports, and an optional audio briefing goes to the leader's own Advisor Picks. See [1-on-1 reports](/product/manager-role#1-on-1-reports).
 
 The member's evidence page stays with the member. See [Evidence and evaluation](/product/evidence-and-evaluation).
 
@@ -124,6 +124,16 @@ This list is enforced, not aspirational:
 </Tip>
 
 That last point is the strongest thing to say in a privacy conversation, and it happens to be true.
+
+## What a Skill Deck admin can see
+
+A **Skill Deck admin** is someone on the Skill Deck team whose email is on the admin list that opens the Filament admin panel. From the panel's Teams and Organizations pages, **Open in app** opens that team or organization in the app.
+
+A Skill Deck admin can open any team, member, and organization page, including ones they do not belong to. They see what an organization Owner sees: the member page tabs listed above, including the **1-on-1** tab, its reports and their PDFs, and the member's Tracks, plus the organization's dashboard, Members, Teams, Cycles, Tracks, Billing, and Settings pages.
+
+The view is read-only. Each page shows a callout: "You're viewing this as a Skill Deck admin. Changes are disabled." Every change stays behind the real manager or Owner check on the server: team members, organization invites, teams, billing, settings, Cycles, Tracks, generating a 1-on-1 report, and ending a Track.
+
+The bounds in [A manager does not see](#a-manager-does-not-see) hold for a Skill Deck admin too. The evidence page returns a 403 to anyone who is not the evidence owner.
 
 ## Model providers
 
